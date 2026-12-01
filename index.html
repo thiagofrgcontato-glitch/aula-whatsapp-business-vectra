@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3 funções gratuitas do WhatsApp Business que você não usa | Vectra Mídia</title>
+<meta name="description" content="Aula gratuita da Vectra Mídia: passo a passo com vídeos de Respostas rápidas, Listas (etiquetas) e Catálogo do WhatsApp Business, com modelos prontos e resumo em PDF.">
+<meta name="theme-color" content="#06122B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3 funções gratuitas do WhatsApp Business que você não usa">
+<meta property="og:description" content="Aula prática da Vectra Mídia, com vídeos, modelos prontos para copiar e resumo em PDF.">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="preload" href="assets/fonts/HostGrotesk-VF.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Host Grotesk"; src: url("assets/fonts/HostGrotesk-VF.woff2") format("woff2"); font-weight: 300 800; font-display: swap; }
+:root {
+  --navy: #0C285A; --deep: #06122B; --royal: #1A55C0; --royal-2: #3B6FD1; --yel: #FCE780; --paper: #F1EFEA; --white: #fff;
+  --ink: #06122B; --muted: #4A5670; --muted-d: #B9C6E2; --line: #DDD8CD; --line-d: rgba(255,255,255,.12);
+  --r: 20px; --wrap: 1120px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+[hidden] { display: none !important; }
+html, body { overflow-x: clip; }
+body { margin: 0; font-family: "Host Grotesk", system-ui, sans-serif; color: var(--ink); background: var(--paper); font-size: 17px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+img, video { max-width: 100%; display: block; }
+img { height: auto; }
+a { color: inherit; }
+h1, h2, h3, h4 { margin: 0; line-height: 1.06; letter-spacing: -0.015em; }
+p { margin: 0; }
+.wrap { width: min(var(--wrap), 100% - 40px); margin-inline: auto; }
+.sec { padding: 88px 0; position: relative; overflow: hidden; }
+.dark { background: var(--deep); color: #fff; }
+.navy { background: var(--navy); color: #fff; }
+.paper { background: var(--paper); }
+.para { position: absolute; background: var(--royal); opacity: .18; transform: skewX(-38deg); pointer-events: none; border-radius: 6px; }
+.label { display: inline-flex; align-items: center; gap: 10px; font-size: 13px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--royal); margin-bottom: 16px; }
+.label::before { content: ""; width: 5px; height: 18px; border-radius: 2px; background: var(--yel); }
+.dark .label, .navy .label { color: var(--yel); }
+.h2 { font-size: clamp(34px, 5.2vw, 56px); font-weight: 300; margin-bottom: 18px; }
+.h2 strong { font-weight: 800; color: var(--royal); }
+.dark .h2 strong, .navy .h2 strong { color: var(--yel); }
+.lead { font-size: clamp(17px, 1.7vw, 20px); color: var(--muted); max-width: 720px; }
+.dark .lead, .navy .lead { color: var(--muted-d); }
+.mark { background: var(--yel); color: var(--ink); font-weight: 800; padding: 0 6px; border-radius: 6px; }
+kbd { font-family: inherit; font-weight: 800; background: var(--yel); color: var(--ink); padding: 1px 8px; border-radius: 6px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: inherit; font-weight: 700; font-size: 16px; padding: 15px 24px; border-radius: 14px; border: 0; cursor: pointer; text-decoration: none; transition: transform .15s ease, background .15s ease, box-shadow .15s ease; }
+.btn:hover { transform: translateY(-2px); }
+.btn:focus-visible, button:focus-visible, a:focus-visible { outline: 3px solid var(--yel); outline-offset: 3px; }
+.btn-yel { background: var(--yel); color: var(--ink); box-shadow: 0 10px 30px -12px rgba(252,231,128,.6); }
+.btn-ghost { background: rgba(255,255,255,.07); color: #fff; border: 1.5px solid rgba(255,255,255,.22); }
+.btn-royal { background: var(--royal); color: #fff; }
+.btn svg { width: 20px; height: 20px; flex: none; }
+
+/* header */
+.hdr { position: sticky; top: 0; z-index: 50; background: rgba(6,18,43,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line-d); }
+.hdr .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 68px; }
+.hdr .logo img { height: 34px; width: auto; }
+.nav { display: none; gap: 4px; }
+.nav a { color: #D6DEEF; text-decoration: none; font-size: 15px; font-weight: 600; padding: 8px 12px; border-radius: 10px; }
+.nav a:hover { background: rgba(255,255,255,.07); color: #fff; }
+.hdr-right { display: flex; align-items: center; gap: 12px; }
+.prog-pill { display: none; align-items: center; gap: 8px; color: #D6DEEF; font-size: 14px; font-weight: 600; }
+.prog-dots { display: flex; gap: 4px; }
+.prog-dots i { width: 10px; height: 10px; border-radius: 3px; background: rgba(255,255,255,.18); transform: skewX(-20deg); }
+.prog-dots i.on { background: var(--yel); }
+.hdr .btn { padding: 10px 16px; font-size: 15px; border-radius: 12px; }
+@media (min-width: 980px) { .nav { display: flex; } .prog-pill { display: flex; } }
+
+/* hero */
+.hero { position: relative; overflow: hidden; padding: 72px 0 84px; background: radial-gradient(900px 520px at 80% 60%, rgba(26,85,192,.55), transparent 70%), linear-gradient(170deg, #06122B 0%, #0C285A 100%); }
+.hero .wrap { display: grid; gap: 40px; align-items: center; }
+@media (min-width: 900px) { .hero .wrap { grid-template-columns: 1.25fr .75fr; } }
+.hero h1 { font-weight: 300; font-size: clamp(48px, 8.4vw, 96px); line-height: .98; color: #fff; }
+.hero h1 .g { display: inline-block; background: var(--yel); color: var(--ink); font-weight: 800; padding: 0 16px 6px; border-radius: 14px; margin: 8px 0 14px; }
+.hero h1 small { display: block; font-size: .5em; line-height: 1.1; }
+.hero h1 small b { color: var(--yel); font-weight: 800; }
+.hero p.lead { margin-top: 26px; }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.facts { display: flex; flex-wrap: wrap; gap: 10px 22px; margin-top: 32px; color: var(--muted-d); font-size: 15px; font-weight: 600; }
+.facts span { display: inline-flex; align-items: center; gap: 8px; }
+.facts span::before { content: ""; width: 8px; height: 8px; background: var(--yel); transform: skewX(-25deg); }
+.hero-art { position: relative; justify-self: center; width: min(420px, 82vw); }
+.hero-art img { width: 100%; filter: drop-shadow(0 30px 40px rgba(0,0,0,.35)); animation: float 5s ease-in-out infinite; }
+.hero-art .bubble { position: absolute; z-index: 2; left: -4%; top: 6%; background: #fff; color: var(--ink); font-weight: 700; font-size: 15px; padding: 12px 16px; border-radius: 16px 16px 16px 4px; box-shadow: 0 14px 30px -10px rgba(0,0,0,.4); }
+.hero-art .bubble kbd { margin-left: 2px; }
+@keyframes float { 50% { transform: translateY(-10px); } }
+
+/* como usar */
+.how { padding: 0; background: var(--navy); }
+.how .wrap { display: grid; gap: 1px; background: var(--line-d); border-radius: 0; }
+@media (min-width: 760px) { .how .wrap { grid-template-columns: repeat(3, 1fr); } }
+.how-item { background: var(--navy); color: #fff; padding: 28px 24px; display: grid; grid-template-columns: 44px 1fr; gap: 16px; align-items: start; }
+.how-item i { font-style: normal; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--royal); font-weight: 800; font-size: 19px; }
+.how-item b { display: block; font-size: 18px; margin-bottom: 4px; }
+.how-item span { color: var(--muted-d); font-size: 15px; line-height: 1.45; }
+
+/* antes */
+.before { display: grid; gap: 36px; align-items: center; }
+@media (min-width: 900px) { .before { grid-template-columns: 1fr 1fr; } }
+.navbar-img { background: var(--deep); border-radius: 22px; padding: 18px; box-shadow: 0 24px 50px -24px rgba(6,18,43,.5); }
+.navbar-img img { border-radius: 14px; width: 100%; }
+.navbar-img figcaption { color: var(--muted-d); font-size: 14px; margin-top: 12px; text-align: center; }
+.note { margin-top: 24px; background: #fff; border-left: 5px solid var(--royal); border-radius: 0 14px 14px 0; padding: 16px 20px; font-size: 16px; color: var(--muted); }
+.note b { color: var(--ink); }
+
+/* lessons */
+.lesson { display: grid; gap: 36px; align-items: start; grid-template-areas: "head" "phone" "body"; }
+.lesson-head { grid-area: head; } .lesson-body { grid-area: body; } @media (min-width: 960px) { .lesson-body { margin-top: 30px; } } .phone-col { grid-area: phone; }
+@media (min-width: 960px) {
+  .lesson { grid-template-columns: 360px 1fr; column-gap: 64px; row-gap: 0; grid-template-areas: "phone head" "phone body"; }
+  .lesson.rev { grid-template-columns: 1fr 360px; grid-template-areas: "head phone" "body phone"; }
+}
+.phone-col { position: relative; justify-self: center; width: min(330px, 86vw); }
+@media (min-width: 960px) { .phone-col { position: sticky; top: 96px; } }
+.phone { position: relative; border-radius: 46px; padding: 11px; background: #0B0F1A; box-shadow: 0 0 0 2px #2A3142, 0 40px 70px -30px rgba(0,0,0,.6); }
+.phone::before { content: ""; position: absolute; top: 20px; left: 50%; width: 92px; height: 26px; margin-left: -46px; border-radius: 20px; background: #000; z-index: 2; }
+.phone video { width: 100%; aspect-ratio: 600 / 1248; border-radius: 36px; background: #111; object-fit: cover; }
+.phone-cap { margin-top: 14px; text-align: center; font-size: 14px; color: var(--muted); }
+.dark .phone-cap { color: var(--muted-d); }
+.vctl { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+.vctl button { font: inherit; font-size: 14px; font-weight: 700; border: 1.5px solid var(--line); background: #fff; color: var(--ink); border-radius: 10px; padding: 7px 12px; cursor: pointer; }
+.dark .vctl button { background: rgba(255,255,255,.06); border-color: var(--line-d); color: #fff; }
+.vctl button[aria-pressed="true"] { background: var(--yel); color: var(--ink); border-color: var(--yel); }
+.lesson-num { position: absolute; top: -22px; left: -18px; z-index: 3; width: 64px; height: 64px; border-radius: 18px; display: grid; place-items: center; background: var(--yel); color: var(--ink); font-weight: 800; font-size: 26px; box-shadow: 0 12px 24px -8px rgba(0,0,0,.35); }
+.why { display: grid; grid-template-columns: 44px 1fr; gap: 14px; margin: 26px 0 0; padding: 18px 20px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
+.dark .why { background: rgba(255,255,255,.05); border-color: var(--line-d); }
+.why i { font-style: normal; width: 44px; height: 44px; border-radius: 12px; background: var(--royal); color: #fff; display: grid; place-items: center; }
+.why i svg { width: 22px; height: 22px; }
+.why b { display: block; margin-bottom: 2px; }
+.why span { color: var(--muted); font-size: 16px; }
+.dark .why span { color: var(--muted-d); }
+.steps-title { font-size: 14px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; display: flex; justify-content: space-between; gap: 10px; }
+.dark .steps-title { color: var(--muted-d); }
+.steps-title em { font-style: normal; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.steps { display: grid; gap: 10px; }
+.step { position: relative; overflow: hidden; display: grid; grid-template-columns: 40px 1fr; gap: 14px; text-align: left; width: 100%; font: inherit; color: inherit; background: #fff; border: 1.5px solid var(--line); border-radius: 16px; padding: 16px 58px 16px 18px; cursor: pointer; transition: border-color .2s, background .2s, transform .15s; }
+.step:hover { transform: translateX(3px); }
+.dark .step { background: rgba(255,255,255,.04); border-color: var(--line-d); }
+.step .n { width: 40px; height: 40px; border-radius: 11px; display: grid; place-items: center; font-weight: 800; font-size: 17px; background: var(--paper); color: var(--royal); border: 1.5px solid var(--line); }
+.dark .step .n { background: rgba(255,255,255,.06); color: #fff; border-color: var(--line-d); }
+.step b { display: block; font-size: 18px; line-height: 1.25; margin-bottom: 3px; }
+.step span { color: var(--muted); font-size: 15.5px; line-height: 1.45; }
+.dark .step span { color: var(--muted-d); }
+.step .t { position: absolute; right: 14px; top: 14px; font-size: 12px; font-weight: 700; color: var(--muted); opacity: .7; }
+.dark .step .t { color: var(--muted-d); }
+.step .bar { position: absolute; left: 0; bottom: 0; height: 4px; width: 0; background: var(--yel); }
+.step.on { border-color: var(--royal); }
+.step.on .n { background: var(--royal); color: #fff; border-color: var(--royal); }
+.dark .step.on { border-color: var(--yel); background: rgba(252,231,128,.08); }
+.dark .step.on .n { background: var(--yel); color: var(--ink); border-color: var(--yel); }
+.tip { display: grid; grid-template-columns: 44px 1fr; gap: 14px; margin-top: 22px; padding: 18px 20px; border-radius: 16px; background: var(--yel); color: var(--ink); }
+.tip i { font-style: normal; width: 44px; height: 44px; border-radius: 12px; background: var(--ink); color: var(--yel); display: grid; place-items: center; font-weight: 800; font-size: 20px; }
+.tip p { font-size: 16px; }
+.warn { margin-top: 16px; padding: 16px 20px; border-radius: 0 14px 14px 0; border-left: 5px solid var(--royal); background: #fff; font-size: 16px; color: var(--muted); }
+.warn b { color: var(--royal); }
+.dark .warn { background: rgba(255,255,255,.05); border-color: var(--yel); color: var(--muted-d); }
+.dark .warn b { color: var(--yel); }
+.done-btn { margin-top: 26px; }
+.done-btn[aria-pressed="true"] { background: #1F9D55; color: #fff; box-shadow: none; }
+.sub-h { font-size: clamp(24px, 3vw, 32px); font-weight: 300; margin: 64px 0 8px; }
+.sub-h strong { font-weight: 800; color: var(--royal); }
+.dark .sub-h strong { color: var(--yel); }
+.sub-p { color: var(--muted); margin-bottom: 24px; }
+.dark .sub-p { color: var(--muted-d); }
+
+/* templates */
+.tpl { display: grid; gap: 14px; }
+@media (min-width: 720px) { .tpl { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1060px) { .tpl { grid-template-columns: repeat(3, 1fr); } }
+.t { display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,.05); border: 1px solid var(--line-d); border-radius: 18px; padding: 18px; }
+.t-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.t code { font-family: inherit; font-weight: 800; font-size: 16px; background: var(--yel); color: var(--ink); padding: 4px 10px; border-radius: 8px; }
+.t p { color: #DCE4F4; font-size: 15.5px; line-height: 1.5; flex: 1; }
+.t p em { font-style: normal; color: var(--yel); font-weight: 700; }
+.copy { font: inherit; font-size: 14px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; background: rgba(255,255,255,.08); color: #fff; border: 1px solid var(--line-d); border-radius: 10px; padding: 7px 12px; cursor: pointer; }
+.copy svg { width: 16px; height: 16px; }
+.copy.ok { background: #1F9D55; border-color: #1F9D55; }
+
+/* funnel */
+.funnel { display: grid; gap: 12px; counter-reset: f; }
+@media (min-width: 760px) { .funnel { grid-template-columns: repeat(5, 1fr); } }
+.f { position: relative; border-radius: 18px; padding: 18px 16px 20px; color: #fff; min-height: 150px; }
+.f i { font-style: normal; display: block; font-size: 12px; font-weight: 800; letter-spacing: .16em; opacity: .75; margin-bottom: 10px; }
+.f b { display: block; font-size: 18px; line-height: 1.2; margin-bottom: 6px; }
+.f span { font-size: 14.5px; line-height: 1.4; opacity: .92; display: block; }
+@media (min-width: 760px) { .f:not(:last-child)::after { content: ""; position: absolute; right: -11px; top: 50%; width: 10px; height: 10px; border-top: 3px solid var(--royal); border-right: 3px solid var(--royal); transform: translateY(-50%) rotate(45deg); } }
+
+/* item checklist */
+.grid2 { display: grid; gap: 18px; }
+@media (min-width: 860px) { .grid2 { grid-template-columns: 1fr 1fr; } }
+.card { background: rgba(255,255,255,.05); border: 1px solid var(--line-d); border-radius: 18px; padding: 22px; }
+.card h4 { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--yel); margin-bottom: 14px; }
+.ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.ticks li { display: grid; grid-template-columns: 24px 1fr; gap: 10px; color: #DCE4F4; font-size: 16px; }
+.ticks li::before { content: ""; width: 22px; height: 22px; border-radius: 7px; background: var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2306122B' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 15px no-repeat; margin-top: 1px; }
+.send { display: grid; gap: 10px; counter-reset: sd; list-style: none; margin: 0; padding: 0; }
+.send li { counter-increment: sd; display: grid; grid-template-columns: 30px 1fr; gap: 12px; color: #DCE4F4; font-size: 16px; }
+.send li::before { content: counter(sd); width: 30px; height: 30px; border-radius: 9px; background: var(--royal); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 14px; }
+
+/* juntas */
+.flow { display: grid; gap: 14px; margin-top: 36px; }
+@media (min-width: 900px) { .flow { grid-template-columns: repeat(5, 1fr); } }
+.fl { position: relative; background: rgba(255,255,255,.06); border: 1px solid var(--line-d); border-radius: 18px; padding: 20px 18px; }
+.fl i { font-style: normal; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; background: var(--yel); color: var(--ink); font-weight: 800; margin-bottom: 14px; }
+.fl b { display: block; font-size: 18px; line-height: 1.25; margin-bottom: 6px; }
+.fl span { color: var(--muted-d); font-size: 15px; line-height: 1.45; display: block; }
+.fl small { display: inline-block; margin-top: 12px; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--yel); }
+
+/* checklist */
+.ck-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 26px; }
+.ck-meter { min-width: 240px; }
+.ck-meter b { font-size: 15px; }
+.meter { height: 12px; border-radius: 8px; background: #DDD8CD; overflow: hidden; margin-top: 8px; }
+.meter i { display: block; height: 100%; width: 0; background: var(--royal); border-radius: 8px; transition: width .3s; }
+.ck { display: grid; gap: 10px; }
+@media (min-width: 820px) { .ck { grid-template-columns: 1fr 1fr; } }
+.ck label { display: grid; grid-template-columns: 28px 1fr; gap: 14px; align-items: start; background: #fff; border: 1.5px solid var(--line); border-radius: 14px; padding: 15px 16px; cursor: pointer; font-size: 16.5px; transition: border-color .2s, background .2s; }
+.ck input { appearance: none; -webkit-appearance: none; width: 26px; height: 26px; margin: 0; border-radius: 8px; border: 2px solid var(--royal); display: grid; place-items: center; cursor: pointer; }
+.ck input:checked { background: var(--royal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 17px no-repeat; }
+.ck label:has(input:checked) { border-color: var(--royal); background: #EAF0FC; }
+.ck label:has(input:checked) span { color: var(--muted); text-decoration: line-through; text-decoration-color: rgba(26,85,192,.5); }
+.ck-done { display: none; margin-top: 18px; padding: 16px 20px; background: var(--yel); border-radius: 14px; font-weight: 700; }
+.ck-done.show { display: block; }
+
+/* pdf */
+.pdf { display: grid; gap: 48px; align-items: center; }
+@media (min-width: 900px) { .pdf { grid-template-columns: 1fr 1fr; } }
+.pdf-art { position: relative; justify-self: center; width: min(420px, 86vw); aspect-ratio: 1 / 1.02; }
+.pdf-art img { position: absolute; width: 62%; border-radius: 10px; box-shadow: 0 30px 50px -20px rgba(0,0,0,.6); }
+.pdf-art img:first-child { left: 0; top: 30px; transform: rotate(-6deg); }
+.pdf-art img:last-child { right: 0; top: 0; transform: rotate(5deg); }
+.pdf ul { list-style: none; padding: 0; margin: 24px 0 30px; display: grid; gap: 10px; }
+.pdf li { display: grid; grid-template-columns: 24px 1fr; gap: 10px; color: var(--muted-d); }
+.pdf li::before { content: ""; width: 22px; height: 22px; border-radius: 7px; margin-top: 2px; background: var(--yel) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2306122B' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 15px no-repeat; }
+.pdf .meta { margin-top: 12px; font-size: 14px; color: var(--muted-d); }
+
+/* cta */
+.cta { background: var(--royal); color: #fff; padding: 72px 0; }
+.cta .wrap { display: grid; gap: 30px; align-items: center; }
+@media (min-width: 860px) { .cta .wrap { grid-template-columns: 1fr 260px; } }
+.cta h2 { font-size: clamp(30px, 4.4vw, 46px); font-weight: 300; }
+.cta h2 b { font-weight: 800; color: var(--yel); display: block; }
+.cta p { color: #E4ECFB; margin-top: 16px; max-width: 640px; }
+.cta .btn { margin-top: 26px; }
+.cta img { width: 240px; justify-self: center; filter: drop-shadow(0 24px 30px rgba(0,0,0,.3)); }
+
+/* footer */
+.foot { background: var(--deep); color: var(--muted-d); padding: 48px 0 40px; font-size: 14.5px; }
+.foot .wrap { display: grid; gap: 26px; }
+@media (min-width: 860px) { .foot .wrap { grid-template-columns: 1.2fr 1fr; } }
+.foot img { height: 36px; width: auto; margin-bottom: 14px; }
+.foot h4 { color: #fff; font-size: 13px; letter-spacing: .18em; text-transform: uppercase; margin-bottom: 10px; }
+.foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.foot a { color: #DCE4F4; }
+.foot .legal { grid-column: 1 / -1; border-top: 1px solid var(--line-d); padding-top: 20px; font-size: 13px; }
+
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.in { opacity: 1; transform: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Vectra Mídia, início"><img src="assets/img/logo-vectra-branco.png" alt="Vectra Mídia" width="160" height="56"></a>
+    <nav class="nav" aria-label="Seções da aula">
+      <a href="#antes">Onde fica</a>
+      <a href="#funcao-1">1. Respostas rápidas</a>
+      <a href="#funcao-2">2. Listas</a>
+      <a href="#funcao-3">3. Catálogo</a>
+      <a href="#checklist">Checklist</a>
+    </nav>
+    <div class="hdr-right">
+      <div class="prog-pill" aria-live="polite"><span class="prog-dots"><i></i><i></i><i></i></span><span class="prog-txt">0 de 3</span></div>
+      <a class="btn btn-yel" href="#pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>
+        Baixar PDF
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="topo">
+
+<!-- HERO -->
+<section class="hero dark">
+  <span class="para" style="width:420px;height:120px;right:-120px;top:70px"></span>
+  <span class="para" style="width:260px;height:80px;right:40px;top:210px;opacity:.12"></span>
+  <span class="para" style="width:300px;height:90px;left:-160px;bottom:40px;opacity:.14"></span>
+  <div class="wrap">
+    <div>
+      <div class="label">Aula gratuita · Vectra Mídia</div>
+      <h1>3 funções<br><span class="g">gratuitas</span><small>do WhatsApp Business<br>que você <b>não usa</b></small></h1>
+      <p class="lead">Um passo a passo curto, com vídeos gravados dentro do app, para você responder em segundos, organizar cada cliente e mostrar seus produtos sem sair da conversa.</p>
+      <div class="ctas">
+        <a class="btn btn-yel" href="#antes">Começar a aula
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#pdf">Baixar o resumo em PDF</a>
+      </div>
+      <div class="facts"><span>3 vídeos curtos</span><span>Modelos prontos para copiar</span><span>Checklist para aplicar hoje</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="bubble">Digite <kbd>/</kbd> e responda em segundos</div>
+      <img src="assets/img/bruno-celular.webp" alt="Personagem da Vectra Mídia segurando o celular" width="620" height="775">
+    </div>
+  </div>
+</section>
+
+<!-- COMO USAR -->
+<section class="how" aria-label="Como usar esta aula">
+  <div class="wrap">
+    <div class="how-item"><i>1</i><div><b>Assista</b><span>Cada função tem um vídeo curto gravado no app. Toque num passo para pular direto para ele.</span></div></div>
+    <div class="how-item"><i>2</i><div><b>Faça junto</b><span>Abra o WhatsApp Business no seu celular e repita cada passo enquanto assiste.</span></div></div>
+    <div class="how-item"><i>3</i><div><b>Marque como feito</b><span>Seu progresso fica salvo neste aparelho, para você continuar depois.</span></div></div>
+  </div>
+</section>
+
+<!-- ANTES -->
+<section class="sec paper" id="antes">
+  <div class="wrap before">
+    <div class="reveal">
+      <div class="label">Antes de começar</div>
+      <h2 class="h2">Tudo fica na aba <strong>Ferramentas</strong></h2>
+      <p class="lead">As três funções são do <b>WhatsApp Business</b>, o app gratuito do WhatsApp para empresas. Se o número da sua empresa ainda está no WhatsApp comum, instale o Business primeiro.</p>
+      <p class="note"><b>Não achou a aba Ferramentas?</b> Atualize o app. Em versões antigas, o caminho é <b>Configurações › Ferramentas comerciais</b>. No Android, as Configurações ficam no menu de três pontos.</p>
+    </div>
+    <figure class="navbar-img reveal" style="margin:0">
+      <img src="assets/img/aba-ferramentas.jpg" alt="Barra inferior do WhatsApp Business com a aba Ferramentas destacada" width="1202" height="190">
+      <figcaption>Barra de baixo do app no iPhone. A aba <b style="color:#fff">Ferramentas</b> reúne as funções comerciais.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- FUNÇÃO 1 -->
+<section class="sec dark" id="funcao-1" data-lesson="1">
+  <span class="para" style="width:380px;height:110px;right:-140px;top:60px"></span>
+  <div class="wrap">
+    <div class="lesson">
+      <div class="phone-col reveal">
+        <span class="lesson-num">01</span>
+        <div class="phone"><video muted playsinline loop preload="metadata" poster="assets/video/respostas-rapidas.jpg" aria-label="Vídeo: como usar e criar respostas rápidas no WhatsApp Business"><source src="assets/video/respostas-rapidas.mp4" type="video/mp4"></video></div>
+        <div class="vctl"><button type="button" data-act="toggle">Pausar</button><button type="button" data-act="slow" aria-pressed="false">Câmera lenta</button></div>
+        <p class="phone-cap">Gravado no WhatsApp Business, no iPhone.</p>
+      </div>
+      <div class="lesson-head">
+        <div class="label">Função 01</div>
+        <h2 class="h2">Respostas <strong>rápidas</strong></h2>
+        <p class="lead">Mensagens que você salva uma vez e envia em segundos. Na conversa, digite <kbd>/</kbd> e escolha a resposta. Preço, endereço e horário saem sempre completos, sem digitar tudo de novo.</p>
+        <div class="why"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></i><div><b>Por que ajuda a vender</b><span>Quem responde primeiro sai na frente. O próprio WhatsApp orienta: quanto mais rápida a primeira resposta, maior a chance de a conversa virar venda.</span></div></div>
+      </div>
+      <div class="lesson-body">
+        <div class="steps-title">Passo a passo <em>Toque para ver no vídeo</em></div>
+        <div class="steps">
+          <button class="step" data-t="0"><span class="n">1</span><div><b>Na conversa, digite /</b><span>A lista com as suas respostas salvas aparece acima do teclado.</span></div><span class="t">0:00</span><span class="bar"></span></button>
+          <button class="step" data-t="2.4"><span class="n">2</span><div><b>Toque na resposta e envie</b><span>A mensagem completa entra na conversa, sem você digitar nada.</span></div><span class="t">0:02</span><span class="bar"></span></button>
+          <button class="step" data-t="6.3"><span class="n">3</span><div><b>Toque em Editar para gerenciar</b><span>Você também chega aqui por Ferramentas › Respostas rápidas.</span></div><span class="t">0:06</span><span class="bar"></span></button>
+          <button class="step" data-t="8.0"><span class="n">4</span><div><b>Toque em + e preencha</b><span><b style="display:inline;font-size:inherit">Atalho</b> é a palavra curta depois da barra (ex.: preco). <b style="display:inline;font-size:inherit">Mensagem</b> é o texto completo. Dá para anexar foto ou vídeo.</span></div><span class="t">0:08</span><span class="bar"></span></button>
+        </div>
+        <div class="tip"><i>!</i><p><b>Dica de ouro:</b> no formulário existe a opção <b>Adicionar à lista automaticamente</b>. Assim, quando você enviar a resposta, a conversa já entra na lista certa. Ex.: a resposta <b>/orcamento</b> coloca o cliente em <b>Orçamento enviado</b>.</p></div>
+        <p class="warn"><b>Erro comum:</b> atalhos difíceis de lembrar. Use palavras curtas e sem acento, como preco, pix e endereco. O app guarda até 50 respostas rápidas.</p>
+        <button class="btn btn-yel done-btn" type="button" data-done="1" aria-pressed="false">Marcar como feito</button>
+      </div>
+    </div>
+
+    <h3 class="sub-h">6 respostas <strong>prontas para copiar</strong></h3>
+    <p class="sub-p">Troque o que está em amarelo pelos dados da sua empresa e salve cada uma com o atalho indicado.</p>
+    <div class="tpl">
+      <div class="t"><div class="t-top"><code>/preco</code><button class="copy" type="button">Copiar</button></div><p>Oi, <em>[nome]</em>! Tudo bem? O <em>[produto ou serviço]</em> sai por R$ <em>[valor]</em>. Quer que eu te mande as fotos e as formas de pagamento?</p></div>
+      <div class="t"><div class="t-top"><code>/endereco</code><button class="copy" type="button">Copiar</button></div><p>Estamos na <em>[rua, número, bairro, cidade]</em>. É só abrir a localização: <em>[link do Google Maps]</em>. Te espero aqui!</p></div>
+      <div class="t"><div class="t-top"><code>/horario</code><button class="copy" type="button">Copiar</button></div><p>Nosso atendimento é de segunda a sexta, das <em>[8h]</em> às <em>[18h]</em>, e aos sábados, das <em>[8h]</em> às <em>[12h]</em>. Fora desse horário, deixe sua mensagem que respondemos assim que voltarmos.</p></div>
+      <div class="t"><div class="t-top"><code>/pagamento</code><button class="copy" type="button">Copiar</button></div><p>Você pode pagar no Pix, no cartão de crédito em até <em>[x]</em> vezes ou <em>[outra forma]</em>. Qual fica melhor para você?</p></div>
+      <div class="t"><div class="t-top"><code>/retorno</code><button class="copy" type="button">Copiar</button></div><p>Oi, <em>[nome]</em>! Passando para saber se ficou alguma dúvida sobre o orçamento que te enviei. Posso te ajudar a fechar hoje?</p></div>
+      <div class="t"><div class="t-top"><code>/obrigado</code><button class="copy" type="button">Copiar</button></div><p>Muito obrigado pela confiança, <em>[nome]</em>! Qualquer dúvida, é só chamar aqui. Foi um prazer te atender.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FUNÇÃO 2 -->
+<section class="sec paper" id="funcao-2" data-lesson="2">
+  <div class="wrap">
+    <div class="lesson rev">
+      <div class="phone-col reveal">
+        <span class="lesson-num">02</span>
+        <div class="phone"><video muted playsinline loop preload="metadata" poster="assets/video/listas.jpg" aria-label="Vídeo: como criar listas (etiquetas) no WhatsApp Business"><source src="assets/video/listas.mp4" type="video/mp4"></video></div>
+        <div class="vctl"><button type="button" data-act="toggle">Pausar</button><button type="button" data-act="slow" aria-pressed="false">Câmera lenta</button></div>
+        <p class="phone-cap">Gravado no WhatsApp Business, no iPhone.</p>
+      </div>
+      <div class="lesson-head">
+        <div class="label">Função 02</div>
+        <h2 class="h2">Etiquetas, agora <strong>Listas</strong></h2>
+        <p class="lead">Marcadores para separar as conversas por etapa da venda. Cada lista vira um filtro no topo da aba Conversas. Nas versões novas do app, as antigas etiquetas aparecem com o nome <b>Listas</b>; a ideia é a mesma.</p>
+        <div class="why"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18"/><path d="M6 12h12"/><path d="M10 19h4"/></svg></i><div><b>Por que ajuda a vender</b><span>Nenhum cliente fica esquecido. Você sabe quem pediu orçamento, quem está para pagar e quem já comprou, sem rolar a tela procurando.</span></div></div>
+      </div>
+      <div class="lesson-body">
+        <div class="steps-title">Passo a passo <em>Toque para ver no vídeo</em></div>
+        <div class="steps">
+          <button class="step" data-t="0"><span class="n">1</span><div><b>Abra Ferramentas › Listas</b><span>Fica em “Organize suas conversas”.</span></div><span class="t">0:00</span><span class="bar"></span></button>
+          <button class="step" data-t="2.7"><span class="n">2</span><div><b>Toque em Nova lista</b><span>O app já sugere nomes como Novo cliente, Pagamento pendente e Pago.</span></div><span class="t">0:02</span><span class="bar"></span></button>
+          <button class="step" data-t="4.8"><span class="n">3</span><div><b>Dê o nome da etapa e confirme no ✓</b><span>Ex.: ORÇAMENTO ENVIADO. Para colocar clientes, toque em Adicionar pessoas ou grupos.</span></div><span class="t">0:04</span><span class="bar"></span></button>
+          <button class="step" data-t="8.1"><span class="n">4</span><div><b>Repita para cada etapa</b><span>No vídeo, este trecho está acelerado: CLIENTE FECHADO e Novo contato.</span></div><span class="t">0:08</span><span class="bar"></span></button>
+          <button class="step" data-t="14.95"><span class="n">5</span><div><b>Pronto: use como filtro</b><span>Na aba Conversas, toque na lista para ver só quem está naquela etapa.</span></div><span class="t">0:14</span><span class="bar"></span></button>
+        </div>
+        <p class="warn"><b>Erro comum:</b> criar listas demais. Comece com 4 ou 5 etapas e atualize todo dia. Lista que ninguém atualiza não ajuda a vender.</p>
+        <button class="btn btn-royal done-btn" type="button" data-done="2" aria-pressed="false">Marcar como feito</button>
+      </div>
+    </div>
+
+    <h3 class="sub-h">Funil sugerido <strong>para começar</strong></h3>
+    <p class="sub-p">Crie uma lista para cada etapa e mova o cliente conforme a conversa avança.</p>
+    <div class="funnel">
+      <div class="f" style="background:#1A55C0"><i>ETAPA 1</i><b>Novo contato</b><span>Chamou pela primeira vez.</span></div>
+      <div class="f" style="background:#0C285A"><i>ETAPA 2</i><b>Orçamento enviado</b><span>Já recebeu preço ou proposta.</span></div>
+      <div class="f" style="background:#FCE780;color:#06122B"><i>ETAPA 3</i><b>Aguardando pagamento</b><span>Disse sim, falta pagar.</span></div>
+      <div class="f" style="background:#06122B"><i>ETAPA 4</i><b>Cliente fechado</b><span>Comprou. Hora de agradecer.</span></div>
+      <div class="f" style="background:#3B6FD1"><i>ETAPA 5</i><b>Pós-venda</b><span>Voltar a falar para pedir avaliação ou vender de novo.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FUNÇÃO 3 -->
+<section class="sec dark" id="funcao-3" data-lesson="3">
+  <span class="para" style="width:380px;height:110px;left:-160px;top:80px"></span>
+  <div class="wrap">
+    <div class="lesson">
+      <div class="phone-col reveal">
+        <span class="lesson-num">03</span>
+        <div class="phone"><video muted playsinline loop preload="metadata" poster="assets/video/catalogo.jpg" aria-label="Vídeo: como cadastrar um item no catálogo do WhatsApp Business"><source src="assets/video/catalogo.mp4" type="video/mp4"></video></div>
+        <div class="vctl"><button type="button" data-act="toggle">Pausar</button><button type="button" data-act="slow" aria-pressed="false">Câmera lenta</button></div>
+        <p class="phone-cap">Gravado no WhatsApp Business, no iPhone.</p>
+      </div>
+      <div class="lesson-head">
+        <div class="label">Função 03</div>
+        <h2 class="h2"><strong>Catálogo</strong></h2>
+        <p class="lead">Uma vitrine dos seus produtos ou serviços dentro do WhatsApp, com foto, nome, preço e descrição. O cliente vê no seu perfil e você envia direto na conversa.</p>
+        <div class="why"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9h16v11H4z"/><path d="M9 20v-6h6v6"/></svg></i><div><b>Por que ajuda a vender</b><span>Acaba o vai e vem de “tem foto?” e “quanto custa?”. O cliente recebe tudo organizado e decide mais rápido.</span></div></div>
+      </div>
+      <div class="lesson-body">
+        <div class="steps-title">Passo a passo <em>Toque para ver no vídeo</em></div>
+        <div class="steps">
+          <button class="step" data-t="0"><span class="n">1</span><div><b>Abra Ferramentas › Catálogo</b><span>Fica em “Expanda sua empresa”.</span></div><span class="t">0:00</span><span class="bar"></span></button>
+          <button class="step" data-t="3.2"><span class="n">2</span><div><b>Toque em Adicionar item</b><span>Na tela Gerenciador de Catálogos.</span></div><span class="t">0:03</span><span class="bar"></span></button>
+          <button class="step" data-t="5.4"><span class="n">3</span><div><b>Preencha nome, preço e descrição</b><span>Só o nome é obrigatório, mas preço e descrição ajudam o cliente a decidir.</span></div><span class="t">0:05</span><span class="bar"></span></button>
+          <button class="step" data-t="7.4"><span class="n">4</span><div><b>Adicione fotos ou vídeos e salve</b><span>Use a câmera ou a galeria. Depois toque em Salvar, no canto de cima.</span></div><span class="t">0:07</span><span class="bar"></span></button>
+        </div>
+        <p class="warn"><b>Erro comum:</b> cadastrar e esquecer. Preço ou foto desatualizados geram desconfiança. Revise o catálogo sempre que mudar um preço ou produto.</p>
+        <button class="btn btn-yel done-btn" type="button" data-done="3" aria-pressed="false">Marcar como feito</button>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:64px">
+      <div class="card">
+        <h4>Como enviar na conversa</h4>
+        <ol class="send">
+          <li>Abra a conversa com o cliente.</li>
+          <li>Toque no + (iPhone) ou no clipe (Android).</li>
+          <li>Escolha Catálogo e selecione o item.</li>
+          <li>Envie. O cliente recebe foto, nome e preço juntos.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>Checklist de um item que vende</h4>
+        <ul class="ticks">
+          <li>Foto com boa luz e fundo limpo</li>
+          <li>Nome que o cliente entende, como “Corte + barba”, e não “Combo 2”</li>
+          <li>Preço visível ou “a partir de”</li>
+          <li>Descrição com o que está incluso e o prazo</li>
+          <li>Comece pelos 3 mais vendidos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JUNTAS -->
+<section class="sec navy" id="juntas">
+  <span class="para" style="width:420px;height:120px;right:-140px;bottom:40px;opacity:.25"></span>
+  <div class="wrap">
+    <div class="label">As 3 funções juntas</div>
+    <h2 class="h2">Um atendimento <strong>que vende</strong></h2>
+    <p class="lead">Veja como as três funções trabalham juntas numa conversa de verdade.</p>
+    <div class="flow">
+      <div class="fl reveal"><i>1</i><b>O cliente chama</b><span>Pergunta o preço.</span></div>
+      <div class="fl reveal"><i>2</i><b>Você digita /preco</b><span>Responde em segundos.</span><small>Resposta rápida</small></div>
+      <div class="fl reveal"><i>3</i><b>Envia o item</b><span>Foto, preço e descrição juntos.</span><small>Catálogo</small></div>
+      <div class="fl reveal"><i>4</i><b>Marca a etapa</b><span>A conversa vai para Orçamento enviado.</span><small>Listas</small></div>
+      <div class="fl reveal"><i>5</i><b>Fechou?</b><span>Muda para Cliente fechado e agradece com /obrigado.</span><small>Resposta rápida</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKLIST -->
+<section class="sec paper" id="checklist">
+  <div class="wrap">
+    <div class="ck-head">
+      <div>
+        <div class="label">Checklist</div>
+        <h2 class="h2" style="margin:0">Aplique <strong>hoje</strong></h2>
+      </div>
+      <div class="ck-meter"><b class="ck-count">0 de 10 feitos</b><div class="meter"><i></i></div></div>
+    </div>
+    <div class="ck">
+      <label><input type="checkbox"><span>Instalei o WhatsApp Business no número da empresa</span></label>
+      <label><input type="checkbox"><span>Achei a aba Ferramentas</span></label>
+      <label><input type="checkbox"><span>Criei a resposta /preco</span></label>
+      <label><input type="checkbox"><span>Criei /endereco e /horario</span></label>
+      <label><input type="checkbox"><span>Criei /pagamento, /retorno e /obrigado</span></label>
+      <label><input type="checkbox"><span>Criei as listas do meu funil</span></label>
+      <label><input type="checkbox"><span>Coloquei os clientes atuais nas listas</span></label>
+      <label><input type="checkbox"><span>Cadastrei os 3 itens mais vendidos no catálogo</span></label>
+      <label><input type="checkbox"><span>Enviei um item do catálogo numa conversa de teste</span></label>
+      <label><input type="checkbox"><span>Testei tudo com um número da equipe</span></label>
+    </div>
+    <p class="ck-done">Tudo pronto! Seu WhatsApp Business está organizado para vender.</p>
+  </div>
+</section>
+
+<!-- PDF -->
+<section class="sec dark" id="pdf">
+  <span class="para" style="width:380px;height:110px;right:-150px;top:60px"></span>
+  <div class="wrap pdf">
+    <div class="pdf-art reveal">
+      <img src="assets/img/pdf-pagina-1.webp" alt="Capa do resumo em PDF" width="460" height="650" loading="lazy">
+      <img src="assets/img/pdf-pagina-2.webp" alt="Página do resumo com o passo a passo das respostas rápidas" width="460" height="650" loading="lazy">
+    </div>
+    <div>
+      <div class="label">Material de apoio</div>
+      <h2 class="h2">Baixe o <strong>resumo da aula</strong></h2>
+      <p class="lead">Seis páginas para imprimir ou deixar salvo no celular, com tudo o que você viu aqui.</p>
+      <ul>
+        <li>O passo a passo das 3 funções, com as telas do app</li>
+        <li>As 6 respostas rápidas prontas para copiar</li>
+        <li>O funil de listas e o checklist de um item que vende</li>
+        <li>O checklist final para aplicar hoje</li>
+      </ul>
+      <a class="btn btn-yel" href="material/resumo-aula-whatsapp-business-vectra.pdf" download>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="M7 10.5l5 5 5-5"/><path d="M5 20h14"/></svg>
+        Baixar o PDF gratuito
+      </a>
+      <p class="meta">PDF · 6 páginas · 1,8 MB</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="wrap">
+    <div>
+      <h2>Organizou o WhatsApp?<b>Agora traga mais clientes para ele.</b></h2>
+      <p>A Vectra Mídia cria a estratégia de tráfego pago que leva o cliente certo até a sua conversa. Não é sobre gastar. É investir com estratégia, clareza e foco no resultado.</p>
+      <a class="btn btn-yel" id="cta-contato" href="#" target="_blank" rel="noopener" hidden>Falar com a Vectra Mídia</a>
+    </div>
+    <img src="assets/img/bruno-aprovacao.webp" alt="" width="520" height="599" loading="lazy">
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div>
+      <img src="assets/img/logo-vectra-branco.png" alt="Vectra Mídia" width="160" height="56">
+      <p>Criamos sua estratégia. Fortalecemos sua marca. Aumentamos suas vendas.<br>Teresina · PI</p>
+    </div>
+    <div>
+      <h4>Fontes oficiais</h4>
+      <ul>
+        <li><a href="https://whatsappbusiness.com/pt-br/products/business-app-features/" target="_blank" rel="noopener">Recursos do app WhatsApp Business</a></li>
+        <li><a href="https://whatsappbusiness.com/pt-br/resources/resource-library/use-whatsapp-business-app-reach-business-goals/" target="_blank" rel="noopener">WhatsApp Business: respostas rápidas e metas de negócio</a></li>
+        <li><a href="https://blog.whatsapp.com/focus-on-what-matters-with-custom-lists?lang=pt_br" target="_blank" rel="noopener">Blog do WhatsApp: listas personalizadas</a></li>
+      </ul>
+    </div>
+    <p class="legal">© 2026 Vectra Mídia. WhatsApp é marca da Meta. Este material é independente e não tem vínculo oficial com o WhatsApp. Os nomes dos menus podem mudar conforme a versão do app.</p>
+  </div>
+</footer>
+
+<script>
+/* Link do botão "Falar com a Vectra Mídia". Cole aqui o link do WhatsApp ou do Instagram
+   (ex.: https://wa.me/5586999999999). Enquanto estiver vazio, o botão fica escondido. */
+const LINK_CONTATO = "";
+
+(function () {
+  const KEY = "vectra-aula-wa-v1";
+  let state = { done: [], check: [] };
+  try { state = Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} };
+
+  // contato
+  const cta = document.getElementById("cta-contato");
+  if (LINK_CONTATO) { cta.href = LINK_CONTATO; cta.hidden = false; }
+
+  // progresso das 3 funções
+  const dots = document.querySelectorAll(".prog-dots i"), progTxt = document.querySelector(".prog-txt");
+  const doneBtns = document.querySelectorAll("[data-done]");
+  function paintDone() {
+    doneBtns.forEach(b => {
+      const on = state.done.includes(b.dataset.done);
+      b.setAttribute("aria-pressed", on); b.textContent = on ? "Feito ✓" : "Marcar como feito";
+    });
+    dots.forEach((d, i) => d.classList.toggle("on", state.done.includes(String(i + 1))));
+    progTxt.textContent = state.done.length + " de 3";
+  }
+  doneBtns.forEach(b => b.addEventListener("click", () => {
+    const id = b.dataset.done, i = state.done.indexOf(id);
+    i < 0 ? state.done.push(id) : state.done.splice(i, 1); save(); paintDone();
+  }));
+  paintDone();
+
+  // vídeos com passos clicáveis
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  document.querySelectorAll("[data-lesson]").forEach(sec => {
+    const v = sec.querySelector("video"), steps = [...sec.querySelectorAll(".step")];
+    const times = steps.map(s => parseFloat(s.dataset.t));
+    const tgl = sec.querySelector('[data-act="toggle"]'), slow = sec.querySelector('[data-act="slow"]');
+    let userPaused = false;
+    const sync = () => { tgl.textContent = v.paused ? "Assistir" : "Pausar"; };
+    v.addEventListener("play", sync); v.addEventListener("pause", sync);
+    tgl.addEventListener("click", () => { if (v.paused) { userPaused = false; v.play().catch(() => {}); } else { userPaused = true; v.pause(); } });
+    slow.addEventListener("click", () => { const on = v.playbackRate === 1; v.playbackRate = on ? 0.5 : 1; slow.setAttribute("aria-pressed", on); });
+    steps.forEach((s, i) => s.addEventListener("click", () => { v.currentTime = times[i] + 0.01; userPaused = false; v.play().catch(() => {}); }));
+    v.addEventListener("timeupdate", () => {
+      const t = v.currentTime, dur = v.duration || 0; let k = 0;
+      times.forEach((x, i) => { if (t >= x) k = i; });
+      steps.forEach((s, i) => {
+        s.classList.toggle("on", i === k);
+        const end = i + 1 < times.length ? times[i + 1] : dur;
+        s.querySelector(".bar").style.width = i === k && end > times[i] ? Math.min(100, (t - times[i]) / (end - times[i]) * 100) + "%" : "0";
+      });
+    });
+    if ("IntersectionObserver" in window && !reduce) {
+      new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting && !userPaused) v.play().catch(() => {}); else if (!e.isIntersecting) v.pause();
+      }), { threshold: 0.45 }).observe(v);
+    }
+    sync();
+  });
+
+  // copiar modelos
+  document.querySelectorAll(".copy").forEach(btn => btn.addEventListener("click", async () => {
+    const txt = btn.closest(".t").querySelector("p").innerText.trim();
+    let ok = false;
+    try { await navigator.clipboard.writeText(txt); ok = true; } catch (e) {
+      const ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select(); try { ok = document.execCommand("copy"); } catch (e2) {} ta.remove();
+    }
+    btn.textContent = ok ? "Copiado!" : "Selecione e copie"; btn.classList.toggle("ok", ok);
+    setTimeout(() => { btn.textContent = "Copiar"; btn.classList.remove("ok"); }, 1800);
+  }));
+
+  // checklist
+  const boxes = [...document.querySelectorAll(".ck input")], count = document.querySelector(".ck-count"),
+        meter = document.querySelector(".meter i"), doneMsg = document.querySelector(".ck-done");
+  function paintCk() {
+    const n = boxes.filter(b => b.checked).length;
+    count.textContent = n + " de " + boxes.length + " feitos"; meter.style.width = (n / boxes.length * 100) + "%";
+    doneMsg.classList.toggle("show", n === boxes.length);
+  }
+  boxes.forEach((b, i) => {
+    b.checked = state.check.includes(i);
+    b.addEventListener("change", () => { state.check = boxes.map((x, j) => x.checked ? j : -1).filter(j => j >= 0); save(); paintCk(); });
+  });
+  paintCk();
+
+  // animação de entrada
+  const rv = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: 0.15 });
+    rv.forEach(el => io.observe(el));
+  } else rv.forEach(el => el.classList.add("in"));
+})();
+</script>
+</body>
+</html>
